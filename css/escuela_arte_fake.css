@@ -1,0 +1,48 @@
+h1 {
+  font-family: Arial, sans-serif;
+  font-size: 30pt;
+  font-weight: bold;
+}
+
+.header {
+  text-align: center;
+  color: deeppink;
+}
+
+.logo img {
+  height: 280px;
+  width: auto;
+  vertical-align: middle;
+}
+
+.menu {
+  text-align: center;
+  background-color: lightgray;
+  padding: 10px;
+}
+
+.menu a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: black;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: lightgray;
+  padding: 10px;
+}
+
+.menu a:hover {
+  background-color: deeppink;
+  color: white;
+}
+
+body {
+  background-color: lightpink;
+}
+
+.foto {
+  width: 800px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+}
