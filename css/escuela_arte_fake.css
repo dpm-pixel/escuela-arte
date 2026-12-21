@@ -1,6 +1,19 @@
+html {
+  background-color: #f0f0f0; 
+}
+
+body {
+  background-color: lightpink;
+  margin: 0 10%;             
+  min-height: 100vh;         
+  padding: 20px;             
+}
+
+
+
 h1 {
   font-family: Arial, sans-serif;
-  font-size: 30pt;
+  font-size: 16pt;
   font-weight: bold;
 }
 
@@ -34,10 +47,7 @@ h1 {
 .menu a:hover {
   background-color: deeppink;
   color: white;
-}
-
-body {
-  background-color: lightpink;
+  border-radius: 8%;
 }
 
 .foto {
@@ -45,4 +55,31 @@ body {
   height: auto;
   display: block;
   margin: 20px auto;
+}
+
+.galeria {
+  display:grid;
+  grid-template-columns: 1fr;
+  gap:16px;
+}
+
+@media (min-width: 800px){
+  .galeria{
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1150px){
+  .galeria{
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1600px){
+  .galeria{
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+img {
+  border-radius: 4%;
 }
