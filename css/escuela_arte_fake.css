@@ -75,11 +75,37 @@ h1 {
   }
 }
 
-@media (min-width: 1600px){
-  .galeria{
-    grid-template-columns: repeat(4, 1fr);
+.menu {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 800px){
+  .menu{
+    grid-template-columns: repeat(2, 1fr);
   }
+}
+
+@media (min-width: 1150px){
+  .menu{
+    grid-template-columns: repeat(3, auto);
+  }
+}
+
+@media (min-width: 1600px){
+  .menu{
+    grid-template-columns: repeat(4, auto);
+  }
+
+
+
+
 
 img {
   border-radius: 4%;
 }
+
+
+
+
